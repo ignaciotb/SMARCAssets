@@ -1757,9 +1757,9 @@ MonoBehaviour:
   orientation: 1
   rpm: 0
   RPMMax: 100000
-  RPMMin: 0
-  RPMToForceMultiplier: 0.005
-  RPMReverseMultiplier: 1
+  RPMMin: 31.25
+  RPMToForceMultiplier: 0.0191758
+  RPMReverseMultiplier: 0.5
   FakeSpin: 0
   VisualObjectName: Visuals
   CollisionObjectName: Collision
@@ -16094,9 +16094,9 @@ MonoBehaviour:
   orientation: 1
   rpm: 0
   RPMMax: 100000
-  RPMMin: 0
-  RPMToForceMultiplier: 0.005
-  RPMReverseMultiplier: 1
+  RPMMin: 31.25
+  RPMToForceMultiplier: 0.0191758
+  RPMReverseMultiplier: 0.5
   FakeSpin: 0
   VisualObjectName: Visuals
   CollisionObjectName: Collision
@@ -16865,9 +16865,9 @@ MonoBehaviour:
   orientation: 1
   rpm: 0
   RPMMax: 100000
-  RPMMin: 0
-  RPMToForceMultiplier: 0.005
-  RPMReverseMultiplier: 1
+  RPMMin: 31.25
+  RPMToForceMultiplier: 0.0191758
+  RPMReverseMultiplier: 0.5
   FakeSpin: 0
   VisualObjectName: Visuals
   CollisionObjectName: Collision
@@ -18517,9 +18517,9 @@ MonoBehaviour:
   orientation: 1
   rpm: 0
   RPMMax: 100000
-  RPMMin: 0
-  RPMToForceMultiplier: 0.005
-  RPMReverseMultiplier: 1
+  RPMMin: 31.25
+  RPMToForceMultiplier: 0.0191758
+  RPMReverseMultiplier: 0.5
   FakeSpin: 0
   VisualObjectName: Visuals
   CollisionObjectName: Collision
@@ -20255,9 +20255,9 @@ MonoBehaviour:
   orientation: 1
   rpm: 0
   RPMMax: 100000
-  RPMMin: 0
-  RPMToForceMultiplier: 0.005
-  RPMReverseMultiplier: 1
+  RPMMin: 31.25
+  RPMToForceMultiplier: 0.0191758
+  RPMReverseMultiplier: 0.5
   FakeSpin: 0
   VisualObjectName: Visuals
   CollisionObjectName: Collision
@@ -24996,9 +24996,9 @@ MonoBehaviour:
   orientation: 1
   rpm: 0
   RPMMax: 100000
-  RPMMin: 0
-  RPMToForceMultiplier: 0.005
-  RPMReverseMultiplier: 1
+  RPMMin: 31.25
+  RPMToForceMultiplier: 0.0191758
+  RPMReverseMultiplier: 0.5
   FakeSpin: 0
   VisualObjectName: Visuals
   CollisionObjectName: Collision
@@ -34643,9 +34643,9 @@ MonoBehaviour:
   orientation: 1
   rpm: 0
   RPMMax: 100000
-  RPMMin: 0
-  RPMToForceMultiplier: 0.005
-  RPMReverseMultiplier: 1
+  RPMMin: 31.25
+  RPMToForceMultiplier: 0.0191758
+  RPMReverseMultiplier: 0.5
   FakeSpin: 0
   VisualObjectName: Visuals
   CollisionObjectName: Collision
@@ -37412,9 +37412,9 @@ MonoBehaviour:
   orientation: 1
   rpm: 0
   RPMMax: 100000
-  RPMMin: 0
-  RPMToForceMultiplier: 0.005
-  RPMReverseMultiplier: 1
+  RPMMin: 31.25
+  RPMToForceMultiplier: 0.0191758
+  RPMReverseMultiplier: 0.5
   FakeSpin: 0
   VisualObjectName: Visuals
   CollisionObjectName: Collision
@@ -41000,7 +41000,7 @@ MonoBehaviour:
   pitch: 0
   yaw: 0
   FixedRotation: 0
-  frequency: 10
+  frequency: 50
   hasNewData: 0
   withGravity: 1
   localVelocity: {x: 0, y: 0, z: 0}
@@ -41052,7 +41052,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   topic: mavros/imu/data_raw
   NotARobot: 0
-  frequency: 10
+  frequency: 50
   ignoreSensorState: 0
   useNED: 0
 --- !u!1 &7426440725665643109
@@ -44977,6 +44977,7 @@ GameObject:
   - component: {fileID: 229178221997415274}
   - component: {fileID: 7514729734044225777}
   - component: {fileID: 4132151460690215251}
+  - component: {fileID: 6612483201957744731}
   m_Layer: 0
   m_Name: base_link
   m_TagString: Untagged
@@ -45079,8 +45080,8 @@ ArticulationBody:
   m_LinearDamping: 0.05
   m_AngularDamping: 0.05
   m_JointFriction: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: -0.2085}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_CenterOfMass: {x: 0.000115324, y: -0.0315104, z: -0.208424}
+  m_InertiaTensor: {x: 0.537649, y: 0.384151, z: 0.447141}
   m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
   m_IncludeLayers:
     serializedVersion: 2
@@ -51967,7 +51968,7 @@ PrefabInstance:
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
       propertyPath: Volume
-      value: 0.01785
+      value: 0.0120558
       objectReference: {fileID: 0}
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
@@ -51982,12 +51983,12 @@ PrefabInstance:
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
       propertyPath: UnderwaterDrag
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
       propertyPath: UnderwaterAngularDrag
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
@@ -52076,7 +52077,7 @@ PrefabInstance:
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
       propertyPath: Volume
-      value: 0.01785
+      value: 0.0120558
       objectReference: {fileID: 0}
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
@@ -52091,12 +52092,12 @@ PrefabInstance:
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
       propertyPath: UnderwaterDrag
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
       propertyPath: UnderwaterAngularDrag
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
@@ -52185,7 +52186,7 @@ PrefabInstance:
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
       propertyPath: Volume
-      value: 0.01785
+      value: 0.0120558
       objectReference: {fileID: 0}
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
@@ -52200,12 +52201,12 @@ PrefabInstance:
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
       propertyPath: UnderwaterDrag
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
       propertyPath: UnderwaterAngularDrag
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
@@ -52304,7 +52305,12 @@ PrefabInstance:
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
       propertyPath: UnderwaterDrag
-      value: 2
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
+        type: 3}
+      propertyPath: Volume
+      value: 0.0120558
       objectReference: {fileID: 0}
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
@@ -52314,7 +52320,7 @@ PrefabInstance:
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
       propertyPath: UnderwaterAngularDrag
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
@@ -52413,7 +52419,12 @@ PrefabInstance:
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
       propertyPath: UnderwaterDrag
-      value: 2
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
+        type: 3}
+      propertyPath: Volume
+      value: 0.0120558
       objectReference: {fileID: 0}
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
@@ -52423,7 +52434,7 @@ PrefabInstance:
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
       propertyPath: UnderwaterAngularDrag
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
@@ -52512,7 +52523,7 @@ PrefabInstance:
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
       propertyPath: Volume
-      value: 0.01785
+      value: 0.0120558
       objectReference: {fileID: 0}
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
@@ -52527,12 +52538,12 @@ PrefabInstance:
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
       propertyPath: UnderwaterDrag
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
       propertyPath: UnderwaterAngularDrag
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5935641589257227573, guid: 3a014debc3b3e05449edaee2fa65ba19,
         type: 3}
@@ -52555,3 +52566,24 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 7464940752916824284}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &6612483201957744731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8139956753463183973}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20c401542845403ab2d35c479b4bc78d, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  ConnectedArticulationBody: {fileID: 7514729734044225777}
+  ConnectedRigidbody: {fileID: 0}
+  LinearDamping: {x: 17.4992, y: 16.6391, z: 24.8818}
+  QuadraticDamping: {x: 14.609, y: 7.6989, z: 21.7176}
+  AngularLinearDamping: {x: 0.442642, y: 0.661836, z: 0.165221}
+  AngularQuadraticDamping: {x: 0.167638, y: 0.236338, z: 0.357229}
+  ScaleWithSubmersion: 1
+  AppliedForceBody: {x: 0, y: 0, z: 0}
+  AppliedTorqueBody: {x: 0, y: 0, z: 0}
